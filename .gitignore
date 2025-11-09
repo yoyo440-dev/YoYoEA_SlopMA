@@ -1,0 +1,6 @@
+MQL4/Experts/*.ex4
+MQL4/Experts/*.ex5
+*.tmp
+*.swp
+.DS_Store
+.vscode/
